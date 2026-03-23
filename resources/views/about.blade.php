@@ -23,8 +23,9 @@
     <h2>¿Es seguro tener nuestra información en esta aplicación?</h2>
 
     <p>
-        Nos aseguramos de seguir las buenas practicas para que sea una aplicación confiable para los usuarios finales. Pero es importante recalcar que ninguna 
-        aplicación es segura.
+        Nos aseguramos de seguir las buenas practicas para que sea una aplicación confiable para los usuarios finales. Pero es importante de no brindar 
+        información valiosa a terceros, eso corre bajo su responsabilidad. Nosotros solo nos enfocamos en brindarles una solucion de empleos, pero lo que usted brinde 
+        cae bajo su responsabilidad. Tenga criterio porfavor y no sea tonto.
     </p>
 
 </section>

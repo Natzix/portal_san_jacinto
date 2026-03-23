@@ -17,24 +17,18 @@
     </div>
 
     <div class="menu">
-        <a href="#">Inicio</a>
-        <a href="#">Buscar empleos</a>
-        <a href="#">Publicar trabajo</a>
-
-
-        <a href="#">Mi cuenta</a>
+        <a href="/">Inicio</a>
+        <a href="#">Buscar chamba</a>
+        <a href="#">Publicar empleo</a>
+        <a href="/about">Acerca</a>
+        <a href="#">Registrarse</a>
+        <a href="#">Ingresar</a>
     </div>
 
 </div>
 
-
-
 <!-- HERO -->
-
-
-
     {{ $slot }}
-
 <!-- ABOUT -->
 
 </body>
